@@ -52,7 +52,7 @@ export function ProductGrid({ products, blackFriday = false }: ProductGridProps)
                   Black Friday
                 </span>
               )}
-              {product.prixReduit != null && product.prixReduit > 0 && (
+              {!blackFriday && product.prixReduit != null && product.prixReduit > 0 && (
                 <span className="bg-[#493A2E] text-white px-2 py-0.5 text-xs font-black uppercase">
                   PROMO
                 </span>

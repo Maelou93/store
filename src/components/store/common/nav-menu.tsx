@@ -54,7 +54,7 @@ const menuItems: MenuItem[] = [
     link: "/categories/femmes/nouveautes",
   },
   {
-    titre: "Dernière chance",
+    titre: "Black Friday",
     link: "/categories/femmes/derniere-chance",
   },
   {
