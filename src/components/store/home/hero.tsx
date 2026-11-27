@@ -24,7 +24,7 @@ export default function Hero() {
             src={config.homepage_hero_image}
             alt="Collection streetwear"
             fill
-            className="object-cover object-center opacity-60"
+            className="object-cover object-center opacity-80"
             priority
             quality={95}
           />

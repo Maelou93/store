@@ -27,7 +27,7 @@ export default function BlackFridayVisual() {
       {/* Dégradé de fond pour la lisibilité */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 z-[1] bg-[radial-gradient(ellipse_at_75%_35%,rgba(232,217,197,0.14),transparent_55%),linear-gradient(to_top,rgba(0,0,0,0.75),transparent_60%)]"
+        className="pointer-events-none absolute inset-0 z-[1] bg-[radial-gradient(ellipse_at_75%_35%,rgba(232,217,197,0.1),transparent_55%),linear-gradient(to_top,rgba(0,0,0,0.35),transparent_50%)]"
       />
 
       {/* Grand titre graphique */}
@@ -43,7 +43,7 @@ export default function BlackFridayVisual() {
             </span>
             <span
               className="block text-[22vw] text-transparent md:text-[9.5vw]"
-              style={{ WebkitTextStroke: "2px #E8D9C5" }}
+              style={{ WebkitTextStroke: "3px #E8D9C5" }}
             >
               Friday
             </span>
