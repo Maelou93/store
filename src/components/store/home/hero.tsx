@@ -2,6 +2,7 @@
 
 import { useHomePageConfig } from "@/hooks/useHomePageConfig";
 import Image from "next/image";
+import BlackFridayVisual from "./black-friday-visual";
 
 export default function Hero() {
   const { config, isLoading } = useHomePageConfig();
@@ -29,6 +30,9 @@ export default function Hero() {
           />
           {/* Gradient overlay streetwear */}
         </div>
+
+        {/* Visuel Black Friday */}
+        <BlackFridayVisual />
 
         {/* Content */}
         <div className="relative z-10 h-full flex items-end pb-16 md:pb-20">
