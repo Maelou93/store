@@ -48,18 +48,18 @@ export default function BlackFridayVisual() {
               Friday
             </span>
           </div>
-        </div>
-      </div>
 
-      {/* CTA */}
-      <div className="absolute bottom-6 right-4 z-20 md:bottom-16 md:right-[6vw]">
-        <Link
-          href="/produits"
-          className="inline-flex items-center gap-3 bg-[#E8D9C5] px-6 py-3 text-xs font-black uppercase tracking-[0.25em] text-zinc-950 transition-colors hover:bg-white"
-        >
-          Découvrir les offres
-          <span aria-hidden>→</span>
-        </Link>
+          {/* CTA centré sous le titre */}
+          <div className="pointer-events-auto mt-6 flex justify-center md:mt-8">
+            <Link
+              href="/categories/femmes/derniere-chance"
+              className="inline-flex items-center gap-3 bg-[#E8D9C5] px-6 py-3 text-xs font-black uppercase tracking-[0.25em] text-zinc-950 transition-colors hover:bg-white"
+            >
+              Découvrir les offres
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </div>
       </div>
 
       <style>{`

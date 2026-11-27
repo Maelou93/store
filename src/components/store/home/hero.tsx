@@ -34,34 +34,8 @@ export default function Hero() {
         {/* Visuel Black Friday */}
         <BlackFridayVisual />
 
-        {/* Content */}
-        <div className="relative z-10 h-full flex items-end pb-16 md:pb-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div className="max-w-2xl space-y-6">
-              {/* Tag */}
-              <div className="inline-flex items-center gap-2">
-                <span className="w-8 h-0.5 bg-[#493A2E]" />
-                <span className="text-[#6B5848] text-xs font-bold tracking-[0.3em] uppercase">
-                  {config.homepage_hero_subtitle}
-                </span>
-              </div>
-
-              {/* Main heading */}
-              <h1 className="text-xl md:text-3xl lg:text-4xl font-semibold text-white leading-tight uppercase tracking-tight">
-                {config.homepage_hero_title}
-              </h1>
-
-            </div>
-          </div>
-        </div>
-
-        {/* Side text decoration */}
-        <div className="absolute right-6 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center gap-3 z-10">
-          <div className="w-0.5 h-20 bg-gradient-to-b from-transparent to-[#493A2E]" />
-          <span className="text-zinc-500 text-xs font-bold tracking-[0.4em] uppercase [writing-mode:vertical-rl]">
-            NEW COLLECTION
-          </span>
-        </div>
+        {/* Titre de page (invisible, conservé pour l'accessibilité et le SEO) */}
+        <h1 className="sr-only">Black Friday</h1>
       </div>
     </section>
   );
