@@ -4,9 +4,11 @@ import Link from "next/link";
 
 interface ProductGridProps {
   products: TypeProduct[];
+  /** Affiche l'étiquette "Black Friday" sur chaque produit */
+  blackFriday?: boolean;
 }
 
-export function ProductGrid({ products }: ProductGridProps) {
+export function ProductGrid({ products, blackFriday = false }: ProductGridProps) {
   const activeProducts = products.filter((product) => product.actif === true);
 
   if (activeProducts.length === 0) {
@@ -45,6 +47,11 @@ export function ProductGrid({ products }: ProductGridProps) {
 
             {/* Badges */}
             <div className="absolute top-3 left-3 flex flex-col gap-1 z-10">
+              {blackFriday && (
+                <span className="bg-zinc-950 text-[#E8D9C5] px-2 py-0.5 text-xs font-black uppercase tracking-wider">
+                  Black Friday
+                </span>
+              )}
               {product.prixReduit != null && product.prixReduit > 0 && (
                 <span className="bg-[#493A2E] text-white px-2 py-0.5 text-xs font-black uppercase">
                   PROMO
