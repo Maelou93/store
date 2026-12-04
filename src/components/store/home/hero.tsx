@@ -31,22 +31,27 @@ export default function Hero() {
         </div>
 
         {/* Content */}
-        <div className="relative z-10 h-full flex items-end pb-16 md:pb-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div className="max-w-2xl space-y-6">
-              {/* Tag */}
-              <div className="inline-flex items-center gap-2">
-                <span className="w-8 h-0.5 bg-[#493A2E]" />
-                <span className="text-[#6B5848] text-xs font-bold tracking-[0.3em] uppercase">
-                  {config.homepage_hero_subtitle}
-                </span>
-              </div>
+        <div className="relative z-10 h-full flex items-center justify-center px-4">
+          <div className="flex flex-col items-center text-center gap-5 md:gap-7">
+            {/* Tag */}
+            <div className="flex items-center gap-3 md:gap-4">
+              <span className="w-8 md:w-14 h-px bg-[#E8D9C5]" />
+              <span className="text-[#E8D9C5] text-[10px] md:text-xs font-bold tracking-[0.4em] uppercase">
+                Collection
+              </span>
+              <span className="w-8 md:w-14 h-px bg-[#E8D9C5]" />
+            </div>
 
-              {/* Main heading */}
-              <h1 className="text-xl md:text-3xl lg:text-4xl font-semibold text-white leading-tight uppercase tracking-tight">
-                {config.homepage_hero_title}
-              </h1>
+            {/* Main heading */}
+            <h1 className="text-5xl sm:text-7xl lg:text-8xl font-black text-white leading-none uppercase tracking-[0.08em] drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
+              {config.homepage_hero_title}
+            </h1>
 
+            {/* Accent */}
+            <div className="flex items-center gap-2">
+              <span className="w-10 h-0.5 bg-[#E8D9C5]" />
+              <span className="w-1.5 h-1.5 rotate-45 bg-[#E8D9C5]" />
+              <span className="w-10 h-0.5 bg-[#E8D9C5]" />
             </div>
           </div>
         </div>
